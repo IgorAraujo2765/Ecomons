@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tutorial - Ecomons: Jornada Ecológica</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      background-color: #1B0930;
+      color: #C87341;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    .page-content {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 40px;
+      text-align: center;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 10px 20px;
+      border-bottom: 2px solid #C87341;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #C87341;
+      letter-spacing: 2px;
+      text-shadow: 0 0 10px #C87341;
+    }
+
+    .content-block {
+      margin-top: 50px;
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid #C87341;
+      border-radius: 15px;
+      padding: 25px;
+      text-align: left;
+      box-shadow: 0 0 20px rgba(200, 115, 65, 0.2);
+    }
+
+    .content-block h2 {
+      color: #C87341;
+      font-size: 1.6em;
+      margin-bottom: 15px;
+      border-left: 4px solid #C87341;
+      padding-left: 10px;
+    }
+
+    .content-block p {
+      line-height: 1.7;
+      font-size: 1em;
+      color: #E6BFA0;
+      margin: 10px 0;
+    }
+
+    .icon {
+      width: 50px;
+      vertical-align: middle;
+      margin-right: 10px;
+    }
+
+    .illustration {
+      width: 100%;
+      max-width: 600px;
+      margin-top: 15px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(200, 115, 65, 0.3);
+    }
+
+    .tutorial-controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      justify-content: center;
+      margin-top: 20px;
+    }
+
+    .control-item {
+      display: flex;
+      align-items: center;
+      width: 400px;
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid #C87341;
+      border-radius: 10px;
+      padding: 10px;
+      box-shadow: 0 0 10px rgba(200, 115, 65, 0.1);
+    }
+
+    .control-item p {
+      margin: 0;
+    }
+
+    .navigation-buttons {
+      margin-top: 50px;
+      text-align: center;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: #C87341;
+      color: #1B0930;
+      padding: 12px 25px;
+      margin: 10px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #E6BFA0;
+      color: #1B0930;
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .fade-in {
+      animation: fadeIn 0.8s ease-in-out;
+    }
+    nav {
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    nav a { 
+      color: #C87341;
+      text-decoration: none;
+      font-size: 1.2rem;
+      margin: 0 15px;
+      padding: 10px 20px;
+      border: 1px solid #C87341;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #C87341;
+      color: #1B0930;
+      box-shadow: 0 0 10px #C87341;
+    }
+  </style>
+</head>
+
+<body>
+  <section class="page-content fade-in">
+ <nav>
+    <a href="index.html">Início</a>
+    <a href="historia.html">História</a>
+    <a href="mundo.html">O mundo</a>
+    <a href="monsterpedia.html">Monsterpédia</a>
+  </nav>
+    <h1 class="page-title">Tutorial</h1>
+
+    <!-- Controles -->
+    <div class="content-block">
+      <h2>🎮 Controles</h2>
+      <div class="tutorial-controls">
+        <div class="control-item">
+          <img src="assets/images/buttons.png" alt="Teclas de setas" class="icon">
+          <p><strong>Movimentação:</strong> Use as setas do teclado para mover seu personagem e explorar o mapa.</p>
+        </div>
+        <div class="control-item">
+          <img src="assets/images/click.png" alt="Mouse" class="icon">
+          <p><strong>Escolhas:</strong> Utilize o mouse para selecionar opções e selecionar o que deseja.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seleção de Ecomon -->
+    <div class="content-block">
+      <h2>🔹 Seleção de Ecomon</h2>
+      <p>Antes de cada combate você poderá escolher até 3 ecomons para te ajudar na luta.</p>
+      <img src="assets/images/selecao-ecomon.png" alt="Seleção de Ecomon" class="illustration">
+    </div>
+
+    <!-- Combate -->
+    <div class="content-block">
+      <h2>⚔️ Combate</h2>
+      <p><strong>Ataque:</strong> Escolha a habilidade de seu Ecomon, então escolha qual ou quais oponentes atingir. Pense antes de agir!</p>
+      <p><strong>Turno do Oponente:</strong> Após seu ataque, o inimigo revida. Observe padrões para contra-atacar.</p>
+      <p><strong>Vitória:</strong> Ao zerar os pontos de vida do oponente você vence, ganhando experiencia de ecomons; itens e materiais para fusão!</p>
+      <p><strong>Derrota:</strong> Se perder, retornará ao último abrigo seguro visitado.</p>
+    </div>
+
+    <!-- Fusão -->
+    <div class="content-block">
+      <h2>💎 Fusão</h2>
+      <p><strong>O que é:</strong> A fusão permite que você, usando o fuzionator 2025x, junte dois materiais reciclados para gerar um ecomon.</p>
+      <p><strong>Loots:</strong> Fragmentos coletados em batalhas permitem fusões raras e poderosas.</p>
+      <p><strong>Fortalecimento:</strong> Cada fusão que gerar ecomon repetido fortalece aquele ecomon, aumentando seus status.</p>
+      <img src="assets/images/fuzionator.png" alt="Seleção de Ecomon" class="illustration">
+    </div>
+
+    <!-- Objetivo -->
+    <div class="content-block">
+      <h2>🌱 Objetivo do Jogo</h2>
+      <p>Em <strong>Ecomons: Jornada Ecológica</strong>, a humanidade vive nas sombras após o apocalipse ecológico.  
+      Sua missão é restaurar o equilíbrio natural, erradicar o lixo e descobrir o que está causando tudo.</p>
+    </div>
+
+  
+
+  </section>
+</body>
+</html>

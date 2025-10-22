@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monsterpédia - ECOMONS: Jornada Ecológica</title>
+  <style>
+    body {
+      background-color: #1B0930;
+      color: #C87341;
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      text-align: center;
+      padding: 40px 20px 10px 20px;
+      border-bottom: 2px solid #C87341;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #C87341;
+      letter-spacing: 2px;
+      text-shadow: 0 0 10px #C87341;
+    }
+
+    nav {
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    nav a {
+      color: #C87341;
+      text-decoration: none;
+      font-size: 1.2rem;
+      margin: 0 15px;
+      padding: 10px 20px;
+      border: 1px solid #C87341;
+      border-radius: 20px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #C87341;
+      color: #1B0930;
+      box-shadow: 0 0 10px #C87341;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .monster-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 30px;
+      justify-items: center;
+    }
+
+    .monster-card {
+      background-color: rgba(255, 255, 255, 0.05);
+      border: 1px solid #C87341;
+      border-radius: 15px;
+      text-align: center;
+      padding: 15px;
+      transition: transform 0.3s, box-shadow 0.3s;
+      cursor: pointer;
+      width: 180px;
+      overflow: hidden;
+    }
+
+    .monster-card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 15px #C87341;
+    }
+
+    .monster-card img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    .monster-card h3 {
+      margin: 0;
+      font-size: 1.2em;
+    }
+
+    .monster-details {
+      display: none;
+      background-color: rgba(200, 115, 65, 0.1);
+      border-top: 1px solid #C87341;
+      padding: 15px;
+      margin-top: 10px;
+      border-radius: 10px;
+      animation: fadeIn 0.5s ease;
+    }
+
+    .monster-details img {
+      width: 140px;
+      height: 140px;
+      object-fit: contain;
+      display: block;
+      margin: 0 auto 10px auto;
+      border-radius: 10px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .monster-details p {
+      margin: 8px 0;
+      font-size: 0.95em;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      border-top: 2px solid #C87341;
+      font-size: 0.9em;
+      opacity: 0.8;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Monsterpédia</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="historia.html">História</a>
+    <a href="mundo.html">O Mundo</a>
+    <a href="tutorial.html">Tutorial</a>
+  </nav>
+
+  <main>
+    <div class="monster-grid">
+
+      <!-- Monstro 1 -->
+      <div class="monster-card" onclick="toggleDetails(1)">
+        <img src="assets/images/monstro1.png" alt="Monstro 1">
+        <h3>COOLANT SPAWN</h3>
+        <div class="monster-details" id="details-1">
+          <img src="assets/images/monstro1.png" alt="Sprite Scraptor">
+          <p><strong>Categoria:</strong> Fraco </p>
+          <p><strong>Tamanho:</strong> 85cm - 1m</p>
+          <p><strong>Peso:</strong> 15kg</p>
+          <p><strong>Definição:</strong> Uma criatura amorfa feita de fluidos de computadores antigos e dados corrompidos.
+Não pensa, não fala — apenas se move instintivamente, devorando tudo que pulsa energia.
+Um resquício do passado digital que se tornou selvagem e imprevisível...</p>
+          <p><em>"Ghhrrr—zzzt—KRRRHHHhh!!”</em></p>
+        </div>
+      </div>
+
+      <!-- Monstro 2 -->
+      <div class="monster-card" onclick="toggleDetails(2)">
+        <img src="assets/images/monstro2.png" alt="Monstro 2">
+        <h3>SCREENMAW</h3>
+        <div class="monster-details" id="details-2">
+          <img src="assets/images/monstro2.png" alt="Sprite Grimroot">
+          <p><strong>Categoria:</strong> Normal</p>
+          <p><strong>Tamanho:</strong> 1,30m</p>
+          <p><strong>Peso:</strong> 50kg</p>
+          <p><strong>Definição:</strong> Um monitor carnívoro com dentes de vidro e uma língua feita de fios elétricos.
+Devora tudo que se move e fareja suas presas através do calor e da energia.
+Entre rugidos metálicos, murmura fragmentos de palavras humanas esquecidas no tempo.</p>
+          <p><em>“Rhhhggghhh—fom... mee... dáá... dóóóói!!”</em></p>
+        </div>
+      </div>
+
+      <!-- Monstro 3 -->
+      <div class="monster-card" onclick="toggleDetails(3)">
+        <img src="assets/images/monstro3.png" alt="Monstro 3">
+        <h3>CYBERBANE</h3>
+        <div class="monster-details" id="details-3">
+          <img src="assets/images/monstro3.png" alt="Sprite Ferrogon">
+          <p><strong>Categoria:</strong> Forte</p>
+          <p><strong>Tamanho:</strong> 2,10m</p>
+          <p><strong>Peso:</strong> 110kg</p>
+          <p><strong>Introdução:</strong> Um guerreiro cibernético consciente, criado para destruir.
+Impiedoso, ataca tudo que se move sem hesitar, obedecendo a uma força maior e desconhecida.
+Inteligente e calculista, é um inimigo que não sente compaixão — apenas cumpre sua missão de devastar e dominar.</p>
+          <p><em>“Sua esperança é inútil. Prepare-se para cair.”</em></p>
+        </div>
+      </div>
+
+      <!-- Monstro 4 -->
+      <div class="monster-card" onclick="toggleDetails(4)">
+        <img src="assets/images/monstro4.png" alt="Monstro 4">
+        <h3>RAINHA DA SUCATA</h3>
+        <div class="monster-details" id="details-4">
+          <img src="assets/images/monstro4.png" alt="Sprite Blightmare">
+          <p><strong>Categoria:</strong> Chefão</p>
+          <p><strong>Tamanho:</strong> 3m</p>
+          <p><strong>Peso:</strong> 250kg</p>
+          <p><strong>Introdução:</strong> Um colosso forjado do desprezo humano: um emaranhado vivo de sucata, cabos e placas corroídas que tomou consciência e ergueu-se como armadura e soberana. Ela governa seu território com punho de ferro — esmagando, magnetizando e corroendo tudo que ousa atravessar seu domínio. Orgulhosa e vaidosa, alimenta-se do medo alheio; cada medo refletido em sua couraça é um tributo que a fortalece. Enfrentá‑la é encarar a própria sucata do mundo reconstituída em vontade — e perder.</p>
+          <p><em>“Curvem-se à minha coroa de ferro — eu sou o fim do seu mundo.”</em></p>
+        </div>
+      </div>
+
+      
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 ECOMONS: Jornada Ecológica — Todos os direitos reservados.</p>
+  </footer>
+
+  <script>
+    function toggleDetails(id) {
+      const details = document.getElementById(`details-${id}`);
+      details.style.display = details.style.display === "block" ? "none" : "block";
+    }
+  </script>
+</body>
+</html>
